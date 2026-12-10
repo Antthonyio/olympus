@@ -1,0 +1,73 @@
+# =====================================================================
+# Olympus — o repositorio NAO versiona o jogo (ver docs/GIT-E-PUBLICACAO.md)
+#
+# Regra: so entram o README, docs/, LICENSE e este .gitignore.
+# Codigo-fonte, assets, configs e arte ficam fora por seguranca.
+# Tudo abaixo e ignorado de proposito.
+# =====================================================================
+
+# --- Codigo-fonte e build ---
+Source/
+SourceArt/
+Binaries/
+Build/
+Intermediate/
+DerivedDataCache/
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+*.code-workspace
+*.target
+*.modules
+*.pdb
+*.obj
+*.lib
+
+# --- Assets do jogo (6,9 GB) ---
+Content/
+
+# --- Configuracao do projeto (inclui tokens e caminhos da maquina) ---
+Config/
+Saved/
+*.ini
+
+# --- Backend / Web / ferramentas (codigo do jogo) ---
+Backend/
+Web/
+Tools/
+
+# --- Projeto Unreal e agentes ---
+*.uproject
+.mcp.json
+.codex/
+.cursor/
+CLAUDE.md
+AGENTS.md
+
+# --- Segredos e dados locais: NUNCA versionar ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+CONTA-GM.txt
+*secret*
+*credentials*
+node_modules/
+__pycache__/
+*.pyc
+
+# --- Logs e lixo ---
+*.log
+*.bak
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
